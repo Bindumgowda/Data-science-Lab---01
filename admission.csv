@@ -1,0 +1,11 @@
+Application_No,Student_Name,Age,Entrance_Exam_Score,Board_Percentage,Branch_Preference,Reservation_Category,Family_Income,Admission_Status
+1001,Rahul,18,88,91,CSE,GM,600000,Selected
+1002,Priya,19,78,85,ECE,OBC,450000,Selected
+1003,Amit,17,65,72,MECH,SC,300000,Waiting
+1004,Anjali,20,92,95,CSE,GM,800000,Selected
+1005,Ravi,18,55,68,CIVIL,ST,250000,Rejected
+1006,Sneha,21,81,88,ECE,OBC,500000,Selected
+1007,Kiran,19,74,79,CSE,GM,550000,Waiting
+1008,Meena,18,95,97,CSE,SC,700000,Selected
+1009,Arun,17,62,70,EEE,OBC,350000,Rejected
+1010,Pooja,20,84,90,IT,GM,650000,Selected
